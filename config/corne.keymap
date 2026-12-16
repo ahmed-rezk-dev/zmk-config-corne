@@ -48,13 +48,13 @@
             // |  TAB |  Q  |  W  |  E  |  R  |  T  |   |  Y  |  U   |  I  |  O  |  P  | BSPC |
             // | CTRL |  A  |  S  |  D  |  F  |  G  |   |  H  |  J   |  K  |  L  |  ;  |  '   |
             // | SHFT |  Z  |  X  |  C  |  V  |  B  |   |  N  |  M   |  ,  |  .  |  /  | ESC  |
-            //                    | GUI | LWR | SPC |   | ENT | RSE  |ALT/WM|
+            //                    | SYS | RSE | SPC |   |ENT/WM| LOWER | ALT |
 
             bindings = <
 &kp ESC    &kp Q              &kp W            &kp E                &kp R            &kp T        &kp Y    &kp U        &kp I                 &kp O             &kp P                  &kp BSPC
 &kp TAB    &hml LEFT_SHIFT A  &hml LEFT_ALT S  &hml LEFT_CONTROL D  &hml LEFT_GUI F  &kp G        &kp H    &hmr RGUI J  &hmr RIGHT_CONTROL K  &hmr RIGHT_ALT L  &hmr RIGHT_SHIFT SEMI  &kp SQT
 &kp LSHFT  &kp Z              &kp X            &kp C                &kp V            &kp B        &kp N    &kp M        &kp COMMA             &kp DOT           &kp FSLH               &kp ESC
-                                               &mo 3                &mo 2            &kp SPACE    &kp RET  &mo 1        &lt 5 RALT
+                                               &mo 3                &mo 2            &kp SPACE    &lt 5 RET  &mo 1        &kp RALT
             >;
 
             label = "Base";
@@ -116,16 +116,17 @@
         };
 
         wm_layer {
-            // Omarchy tiling shortcuts. Hold the Alt/WM thumb to enter; tap stays Alt.
-            // | ⌘1 | ⌘2 | ⌘3 | ⌘4 | ⌘5 |⌘Tab || ⌘6 | ⌘7 | ⌘8 | ⌘9 | ⌘0 |  -- |
-            // | ⌘G |⌘⇧Tab|⌘⌥Tab|  -- |  -- |  --  || ⌘← | ⌘↓ | ⌘↑ | ⌘→ |  -- | -- |
+            // Omarchy tiling shortcuts. Hold the Enter thumb to enter; tap stays Enter.
+            // Focus arrows use the IJKL diamond: I=up, J=left, K=down, L=right.
+            // | ⌘1 | ⌘2 | ⌘3 | ⌘4 | ⌘5 |⌘Tab || ⌘6 | ⌘7 | ⌘↑ | ⌘8 | ⌘9 | ⌘0 |
+            // | ⌘G |⌘⇧Tab|⌘⌥Tab|  -- |  -- |  --  ||  -- | ⌘← | ⌘↓ | ⌘→ |  -- | -- |
             // |⌘⇧1 |⌘⇧2 |⌘⇧3 |⌘⇧4 |⌘⇧5 |  --  ||⌘⇧← |⌘⇧↓ |⌘⇧↑ |⌘⇧→ |⌘⌥← |⌘⌥→ |
-            //                     | ⌘ | -- | SPC || ENT | ALT | -- |
+            //                     | ⌘ | -- | SPC || -- | ALT | -- |
             bindings = <
-&kp LG(N1)          &kp LG(N2)          &kp LG(N3)          &kp LG(N4)          &kp LG(N5)          &kp LG(TAB)          &kp LG(N6)          &kp LG(N7)          &kp LG(N8)          &kp LG(N9)          &kp LG(N0)          &trans
-&kp LG(G)           &kp LG(LS(TAB))     &kp LG(LA(TAB))     &trans              &trans              &trans               &kp LG(LEFT)        &kp LG(DOWN)        &kp LG(UP)          &kp LG(RIGHT)       &trans              &trans
+&kp LG(N1)          &kp LG(N2)          &kp LG(N3)          &kp LG(N4)          &kp LG(N5)          &kp LG(TAB)          &kp LG(N6)          &kp LG(N7)          &kp LG(UP)          &kp LG(N8)          &kp LG(N9)          &kp LG(N0)
+&kp LG(G)           &kp LG(LS(TAB))     &kp LG(LA(TAB))     &trans              &trans              &trans               &trans              &kp LG(LEFT)        &kp LG(DOWN)        &kp LG(RIGHT)       &trans              &trans
 &kp LG(LS(N1))      &kp LG(LS(N2))      &kp LG(LS(N3))      &kp LG(LS(N4))      &kp LG(LS(N5))      &trans               &kp LG(LS(LEFT))     &kp LG(LS(DOWN))    &kp LG(LS(UP))      &kp LG(LS(RIGHT))   &kp LG(LA(LEFT))    &kp LG(LA(RIGHT))
-                                       &kp LGUI            &trans              &kp SPACE           &kp RET             &kp RALT            &trans
+                                       &kp LGUI            &trans              &kp SPACE           &trans              &kp RALT            &trans
             >;
 
             label = "WM";
