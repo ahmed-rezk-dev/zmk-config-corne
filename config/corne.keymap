@@ -117,14 +117,14 @@
 
         wm_layer {
             // Omarchy tiling shortcuts. Hold the Enter thumb to enter; tap stays Enter.
-            // Focus arrows use the IJKL diamond: I=up, J=left, K=down, L=right.
-            // |⌘Tab| ⌘1 | ⌘2 | ⌘3 | ⌘4 | ⌘5 || ⌘6 | ⌘7 | ⌘↑ | ⌘8 | ⌘9 | ⌘0 |
-            // | ⌘G |⌘⇧Tab|⌘⌥Tab|  -- |  -- |  --  ||  -- | ⌘← | ⌘↓ | ⌘→ |  -- | -- |
+            // Focus arrows use HJKL: H=left, J=down, K=up, L=right.
+            // |⌘Tab| ⌘1 | ⌘2 | ⌘3 | ⌘4 | ⌘5 || ⌘6 | ⌘7 | ⌘8 | ⌘9 | ⌘0 |  -- |
+            // | ⌘G |⌘⇧Tab|⌘⌥Tab|  -- |  -- |  --  || ⌘← | ⌘↓ | ⌘↑ | ⌘→ |  -- | -- |
             // |⌘⇧1 |⌘⇧2 |⌘⇧3 |⌘⇧4 |⌘⇧5 |  --  ||⌘⇧← |⌘⇧↓ |⌘⇧↑ |⌘⇧→ |⌘⌥← |⌘⌥→ |
             //                     | ⌘ | -- | SPC || -- | ALT | -- |
             bindings = <
-&kp LG(TAB)         &kp LG(N1)          &kp LG(N2)          &kp LG(N3)          &kp LG(N4)          &kp LG(N5)          &kp LG(N6)          &kp LG(N7)          &kp LG(UP)          &kp LG(N8)          &kp LG(N9)          &kp LG(N0)
-&kp LG(G)           &kp LG(LS(TAB))     &kp LG(LA(TAB))     &trans              &trans              &trans               &trans              &kp LG(LEFT)        &kp LG(DOWN)        &kp LG(RIGHT)       &trans              &trans
+&kp LG(TAB)         &kp LG(N1)          &kp LG(N2)          &kp LG(N3)          &kp LG(N4)          &kp LG(N5)          &kp LG(N6)          &kp LG(N7)          &kp LG(N8)          &kp LG(N9)          &kp LG(N0)          &trans
+&kp LG(G)           &kp LG(LS(TAB))     &kp LG(LA(TAB))     &trans              &trans              &trans               &kp LG(LEFT)        &kp LG(DOWN)        &kp LG(UP)          &kp LG(RIGHT)       &trans              &trans
 &kp LG(LS(N1))      &kp LG(LS(N2))      &kp LG(LS(N3))      &kp LG(LS(N4))      &kp LG(LS(N5))      &trans               &kp LG(LS(LEFT))     &kp LG(LS(DOWN))    &kp LG(LS(UP))      &kp LG(LS(RIGHT))   &kp LG(LA(LEFT))    &kp LG(LA(RIGHT))
                                        &kp LGUI            &trans              &kp SPACE           &trans              &kp RALT            &trans
             >;
