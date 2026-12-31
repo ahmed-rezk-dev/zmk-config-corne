@@ -1,0 +1,570 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1134" height="2328.0" viewBox="0 0 1134 2328.0">
+<defs><style>
+text{font-family:'DejaVu Sans','Arial',sans-serif;fill:#1a1a1a;}
+.title{font-size:24px;font-weight:700;} .subtitle{font-size:12px;fill:#555;}
+.layer-title{font-size:15px;font-weight:700;} .key-label{font-size:11px;text-anchor:middle;dominant-baseline:middle;}
+.key-label-small{font-size:9px;text-anchor:middle;dominant-baseline:middle;fill:#333;}
+.feat{font-size:11px;fill:#222;} .feat-title{font-size:13px;font-weight:700;}
+</style></defs><rect width="100%" height="100%" fill="#fafafa"/>
+<text x="30" y="36" class="title">Corne (42-key) ZMK Keymap — ahmed-rezk-dev</text>
+<text x="30" y="54" class="subtitle">Generated from config/corne.keymap + config/corne.conf + build.yaml | Layers: 6 | Combos: 1 | Homerow mods: 2</text>
+<rect x="20" y="60" width="1094" height="150" rx="8" fill="#fff" stroke="#ccc"/>
+<text x="30" y="82" class="feat-title">Features / Config</text>
+<text x="30" y="102" class="feat">Board: nice_nano_v2 + corne_left/right + nice_view_adapter + nice_view (+ settings_reset build)</text>
+<text x="30" y="122" class="feat">Combos: keys 38+39 (thumb inner) =&gt; &amp;tog 4 Gaming</text>
+<text x="30" y="142" class="feat">Homerow mods: hml/hmr hold-tap 200ms. Base: A=Shift S=Alt D=Ctrl F=GUI | J=GUI K=Ctrl L=Alt ;=Shift</text>
+<text x="30" y="162" class="feat">Thumbs: L=MO3(System) MO2(Raise) SPACE | LT5(RET/WM hold) MO1(Lower) RALT</text>
+<text x="30" y="182" class="feat">MO3 Warpr (right half, muscle-memory columns, mirrored on all 3 rows): U/J/M=Normal(⌘⌃U) I/K/,=Grid(⌘⌃I) O/L/.=Screen(⌘⌃O) P/;/ /=Pick(⌘⌃P) BSPC/&#x27;/ESC(outer)=Hint(⌘⌃Y)</text>
+<text x="30" y="202" class="feat">Config: BT TX PWR +8dBm | Debounce 1/10ms | ZMK Studio unlocked | BLE experimental+passkey | RGB/sleep/OLED/USB-log off</text>
+<text x="30" y="256.0" class="layer-title">Base (default)</text>
+<rect x="20" y="263.0" width="1094" height="285.0" rx="10" fill="#e8f4ff" stroke="#bbb"/>
+<rect x="30" y="268.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="295.0" class="key-label">ESC</text>
+<rect x="110" y="268.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="147.0" y="295.0" class="key-label">Q</text>
+<rect x="190" y="268.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="227.0" y="295.0" class="key-label">W</text>
+<rect x="270" y="268.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="307.0" y="295.0" class="key-label">E</text>
+<rect x="350" y="268.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="387.0" y="295.0" class="key-label">R</text>
+<rect x="430" y="268.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="467.0" y="295.0" class="key-label">T</text>
+<rect x="630" y="268.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="295.0" class="key-label">Y</text>
+<rect x="710" y="268.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="295.0" class="key-label">U</text>
+<rect x="790" y="268.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="295.0" class="key-label">I</text>
+<rect x="870" y="268.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="295.0" class="key-label">O</text>
+<rect x="950" y="268.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="987.0" y="295.0" class="key-label">P</text>
+<rect x="1030" y="268.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="1067.0" y="295.0" class="key-label">BSPC</text>
+<rect x="30" y="328.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="355.0" class="key-label">TAB</text>
+<rect x="110" y="328.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="147.0" y="347.0" class="key-label">A</text>
+<text x="147.0" y="365.0" class="key-label-small" style="fill:#555">⇧L</text>
+<rect x="190" y="328.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="227.0" y="347.0" class="key-label">S</text>
+<text x="227.0" y="365.0" class="key-label-small" style="fill:#555">⌥L</text>
+<rect x="270" y="328.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="307.0" y="347.0" class="key-label">D</text>
+<text x="307.0" y="365.0" class="key-label-small" style="fill:#555">⌃L</text>
+<rect x="350" y="328.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="387.0" y="347.0" class="key-label">F</text>
+<text x="387.0" y="365.0" class="key-label-small" style="fill:#555">⌘L</text>
+<rect x="430" y="328.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="467.0" y="355.0" class="key-label">G</text>
+<rect x="630" y="328.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="355.0" class="key-label">H</text>
+<rect x="710" y="328.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="347.0" class="key-label">J</text>
+<text x="747.0" y="365.0" class="key-label-small" style="fill:#555">⌘R</text>
+<rect x="790" y="328.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="347.0" class="key-label">K</text>
+<text x="827.0" y="365.0" class="key-label-small" style="fill:#555">⌃R</text>
+<rect x="870" y="328.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="347.0" class="key-label">L</text>
+<text x="907.0" y="365.0" class="key-label-small" style="fill:#555">⌥R</text>
+<rect x="950" y="328.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="987.0" y="347.0" class="key-label">;</text>
+<text x="987.0" y="365.0" class="key-label-small" style="fill:#555">⇧R</text>
+<rect x="1030" y="328.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="1067.0" y="355.0" class="key-label">&#x27;</text>
+<rect x="30" y="388.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="415.0" class="key-label">LSHFT</text>
+<rect x="110" y="388.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="147.0" y="415.0" class="key-label">Z</text>
+<rect x="190" y="388.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="227.0" y="415.0" class="key-label">X</text>
+<rect x="270" y="388.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="307.0" y="415.0" class="key-label">C</text>
+<rect x="350" y="388.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="387.0" y="415.0" class="key-label">V</text>
+<rect x="430" y="388.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="467.0" y="415.0" class="key-label">B</text>
+<rect x="630" y="388.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="415.0" class="key-label">N</text>
+<rect x="710" y="388.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="415.0" class="key-label">M</text>
+<rect x="790" y="388.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="415.0" class="key-label">,</text>
+<rect x="870" y="388.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="415.0" class="key-label">.</text>
+<rect x="950" y="388.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="987.0" y="415.0" class="key-label">/</text>
+<rect x="1030" y="388.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="1067.0" y="415.0" class="key-label">ESC</text>
+<rect x="206.0" y="460.0" width="74" height="54" rx="7" fill="#d7ecff" stroke="#5a9fd4"/>
+<text x="243.0" y="479.0" class="key-label">MO 3</text>
+<text x="243.0" y="497.0" class="key-label-small" style="fill:#555">Sys</text>
+<rect x="302.0" y="469.0" width="74" height="54" rx="7" fill="#d7ecff" stroke="#5a9fd4"/>
+<text x="339.0" y="488.0" class="key-label">MO 2</text>
+<text x="339.0" y="506.0" class="key-label-small" style="fill:#555">Raise</text>
+<rect x="398.0" y="457.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="435.0" y="484.0" class="key-label">SPACE</text>
+<rect x="742.0" y="457.0" width="74" height="54" rx="7" fill="#d7ecff" stroke="#5a9fd4"/>
+<text x="779.0" y="476.0" class="key-label">LT5 RET</text>
+<text x="779.0" y="494.0" class="key-label-small" style="fill:#555">WM</text>
+<rect x="838.0" y="469.0" width="74" height="54" rx="7" fill="#d7ecff" stroke="#5a9fd4"/>
+<text x="875.0" y="488.0" class="key-label">MO 1</text>
+<text x="875.0" y="506.0" class="key-label-small" style="fill:#555">Lower</text>
+<rect x="934.0" y="460.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="971.0" y="487.0" class="key-label">RALT</text>
+<text x="30" y="599.0" class="layer-title">Lower (1) - Numbers / BT / Nav</text>
+<rect x="20" y="606.0" width="1094" height="285.0" rx="10" fill="#fff4e6" stroke="#bbb"/>
+<rect x="30" y="611.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="638.0" class="key-label">TAB</text>
+<rect x="110" y="611.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="147.0" y="638.0" class="key-label">1</text>
+<rect x="190" y="611.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="227.0" y="638.0" class="key-label">2</text>
+<rect x="270" y="611.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="307.0" y="638.0" class="key-label">3</text>
+<rect x="350" y="611.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="387.0" y="638.0" class="key-label">4</text>
+<rect x="430" y="611.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="467.0" y="638.0" class="key-label">5</text>
+<rect x="630" y="611.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="638.0" class="key-label">6</text>
+<rect x="710" y="611.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="638.0" class="key-label">7</text>
+<rect x="790" y="611.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="638.0" class="key-label">8</text>
+<rect x="870" y="611.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="638.0" class="key-label">9</text>
+<rect x="950" y="611.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="987.0" y="638.0" class="key-label">0</text>
+<rect x="1030" y="611.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="1067.0" y="638.0" class="key-label">BSPC</text>
+<rect x="30" y="671.0" width="74" height="54" rx="7" fill="#d7ecff" stroke="#5a9fd4"/>
+<text x="67.0" y="690.0" class="key-label">TG 4</text>
+<text x="67.0" y="708.0" class="key-label-small" style="fill:#555">Game</text>
+<rect x="110" y="671.0" width="74" height="54" rx="7" fill="#e6ffe6" stroke="#66aa66"/>
+<text x="147.0" y="698.0" class="key-label">BT 0</text>
+<rect x="190" y="671.0" width="74" height="54" rx="7" fill="#e6ffe6" stroke="#66aa66"/>
+<text x="227.0" y="698.0" class="key-label">BT 1</text>
+<rect x="270" y="671.0" width="74" height="54" rx="7" fill="#e6ffe6" stroke="#66aa66"/>
+<text x="307.0" y="698.0" class="key-label">BT 2</text>
+<rect x="350" y="671.0" width="74" height="54" rx="7" fill="#e6ffe6" stroke="#66aa66"/>
+<text x="387.0" y="698.0" class="key-label">BT 3</text>
+<rect x="430" y="671.0" width="74" height="54" rx="7" fill="#e6ffe6" stroke="#66aa66"/>
+<text x="467.0" y="698.0" class="key-label">BT 4</text>
+<rect x="630" y="671.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="698.0" class="key-label">←</text>
+<rect x="710" y="671.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="698.0" class="key-label">↓</text>
+<rect x="790" y="671.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="698.0" class="key-label">↑</text>
+<rect x="870" y="671.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="698.0" class="key-label">→</text>
+<rect x="950" y="671.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="987.0" y="698.0" class="key-label">—</text>
+<rect x="1030" y="671.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="1067.0" y="698.0" class="key-label">—</text>
+<rect x="30" y="731.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="758.0" class="key-label">LSHFT</text>
+<rect x="110" y="731.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="147.0" y="758.0" class="key-label">—</text>
+<rect x="190" y="731.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="227.0" y="758.0" class="key-label">—</text>
+<rect x="270" y="731.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="307.0" y="758.0" class="key-label">—</text>
+<rect x="350" y="731.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="387.0" y="758.0" class="key-label">—</text>
+<rect x="430" y="731.0" width="74" height="54" rx="7" fill="#ffd6d6" stroke="#cc5555"/>
+<text x="467.0" y="758.0" class="key-label">BOOT</text>
+<rect x="630" y="731.0" width="74" height="54" rx="7" fill="#ffd6d6" stroke="#cc5555"/>
+<text x="667.0" y="758.0" class="key-label">BOOT</text>
+<rect x="710" y="731.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="747.0" y="758.0" class="key-label">—</text>
+<rect x="790" y="731.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="827.0" y="758.0" class="key-label">—</text>
+<rect x="870" y="731.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="907.0" y="758.0" class="key-label">—</text>
+<rect x="950" y="731.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="987.0" y="758.0" class="key-label">—</text>
+<rect x="1030" y="731.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="1067.0" y="758.0" class="key-label">—</text>
+<rect x="206.0" y="803.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="243.0" y="830.0" class="key-label">LGUI</text>
+<rect x="302.0" y="812.0" width="74" height="54" rx="7" fill="#e6ffe6" stroke="#66aa66"/>
+<text x="339.0" y="839.0" class="key-label">BT CLR</text>
+<rect x="398.0" y="800.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="435.0" y="827.0" class="key-label">SPACE</text>
+<rect x="742.0" y="800.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="779.0" y="827.0" class="key-label">RET</text>
+<rect x="838.0" y="812.0" width="74" height="54" rx="7" fill="#ffe0a0" stroke="#cc8800"/>
+<text x="875.0" y="839.0" class="key-label">(held)</text>
+<rect x="934.0" y="803.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="971.0" y="830.0" class="key-label">RALT</text>
+<text x="30" y="942.0" class="layer-title">Raise (2) - Symbols</text>
+<rect x="20" y="949.0" width="1094" height="285.0" rx="10" fill="#f3e8ff" stroke="#bbb"/>
+<rect x="30" y="954.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="981.0" class="key-label">TAB</text>
+<rect x="110" y="954.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="147.0" y="981.0" class="key-label">!</text>
+<rect x="190" y="954.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="227.0" y="981.0" class="key-label">@</text>
+<rect x="270" y="954.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="307.0" y="981.0" class="key-label">#</text>
+<rect x="350" y="954.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="387.0" y="981.0" class="key-label">$</text>
+<rect x="430" y="954.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="467.0" y="981.0" class="key-label">%</text>
+<rect x="630" y="954.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="981.0" class="key-label">^</text>
+<rect x="710" y="954.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="981.0" class="key-label">&amp;</text>
+<rect x="790" y="954.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="981.0" class="key-label">*</text>
+<rect x="870" y="954.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="981.0" class="key-label">(</text>
+<rect x="950" y="954.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="987.0" y="981.0" class="key-label">)</text>
+<rect x="1030" y="954.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="1067.0" y="981.0" class="key-label">BSPC</text>
+<rect x="30" y="1014.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="1041.0" class="key-label">LCTRL</text>
+<rect x="110" y="1014.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="147.0" y="1041.0" class="key-label">—</text>
+<rect x="190" y="1014.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="227.0" y="1041.0" class="key-label">—</text>
+<rect x="270" y="1014.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="307.0" y="1041.0" class="key-label">—</text>
+<rect x="350" y="1014.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="387.0" y="1041.0" class="key-label">—</text>
+<rect x="430" y="1014.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="467.0" y="1041.0" class="key-label">—</text>
+<rect x="630" y="1014.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="1041.0" class="key-label">-</text>
+<rect x="710" y="1014.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="1041.0" class="key-label">=</text>
+<rect x="790" y="1014.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="1041.0" class="key-label">[</text>
+<rect x="870" y="1014.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="1041.0" class="key-label">]</text>
+<rect x="950" y="1014.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="987.0" y="1041.0" class="key-label">\</text>
+<rect x="1030" y="1014.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="1067.0" y="1041.0" class="key-label">`</text>
+<rect x="30" y="1074.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="1101.0" class="key-label">LSHFT</text>
+<rect x="110" y="1074.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="147.0" y="1101.0" class="key-label">—</text>
+<rect x="190" y="1074.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="227.0" y="1101.0" class="key-label">—</text>
+<rect x="270" y="1074.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="307.0" y="1101.0" class="key-label">—</text>
+<rect x="350" y="1074.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="387.0" y="1101.0" class="key-label">—</text>
+<rect x="430" y="1074.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="467.0" y="1101.0" class="key-label">—</text>
+<rect x="630" y="1074.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="1101.0" class="key-label">_</text>
+<rect x="710" y="1074.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="1101.0" class="key-label">+</text>
+<rect x="790" y="1074.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="1101.0" class="key-label">{</text>
+<rect x="870" y="1074.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="1101.0" class="key-label">}</text>
+<rect x="950" y="1074.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="987.0" y="1101.0" class="key-label">|</text>
+<rect x="1030" y="1074.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="1067.0" y="1101.0" class="key-label">~</text>
+<rect x="206.0" y="1146.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="243.0" y="1173.0" class="key-label">LSHFT</text>
+<rect x="302.0" y="1155.0" width="74" height="54" rx="7" fill="#ffe0a0" stroke="#cc8800"/>
+<text x="339.0" y="1182.0" class="key-label">(held)</text>
+<rect x="398.0" y="1143.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="435.0" y="1170.0" class="key-label">SPACE</text>
+<rect x="742.0" y="1143.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="779.0" y="1170.0" class="key-label">RET</text>
+<rect x="838.0" y="1155.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="875.0" y="1182.0" class="key-label">—</text>
+<rect x="934.0" y="1146.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="971.0" y="1173.0" class="key-label">RALT</text>
+<text x="30" y="1285.0" class="layer-title">System (3) - Media / Warpr (hold left thumb outer)</text>
+<rect x="20" y="1292.0" width="1094" height="285.0" rx="10" fill="#e8fff0" stroke="#bbb"/>
+<rect x="30" y="1297.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="1324.0" class="key-label">SLEEP</text>
+<rect x="110" y="1297.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="147.0" y="1324.0" class="key-label">—</text>
+<rect x="190" y="1297.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="227.0" y="1324.0" class="key-label">—</text>
+<rect x="270" y="1297.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="307.0" y="1324.0" class="key-label">—</text>
+<rect x="350" y="1297.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="387.0" y="1324.0" class="key-label">—</text>
+<rect x="430" y="1297.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="467.0" y="1324.0" class="key-label">NEXT</text>
+<rect x="630" y="1297.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="1324.0" class="key-label">VOL+</text>
+<rect x="710" y="1297.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="747.0" y="1316.0" class="key-label">WARPR</text>
+<text x="747.0" y="1334.0" class="key-label-small" style="fill:#555">Normal</text>
+<rect x="790" y="1297.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="827.0" y="1316.0" class="key-label">WARPR</text>
+<text x="827.0" y="1334.0" class="key-label-small" style="fill:#555">Grid</text>
+<rect x="870" y="1297.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="907.0" y="1316.0" class="key-label">WARPR</text>
+<text x="907.0" y="1334.0" class="key-label-small" style="fill:#555">Screen</text>
+<rect x="950" y="1297.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="987.0" y="1316.0" class="key-label">WARPR</text>
+<text x="987.0" y="1334.0" class="key-label-small" style="fill:#555">Pick</text>
+<rect x="1030" y="1297.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="1067.0" y="1316.0" class="key-label">WARPR</text>
+<text x="1067.0" y="1334.0" class="key-label-small" style="fill:#555">Hint</text>
+<rect x="30" y="1357.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="1384.0" class="key-label">COFFEE</text>
+<rect x="110" y="1357.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="147.0" y="1384.0" class="key-label">—</text>
+<rect x="190" y="1357.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="227.0" y="1384.0" class="key-label">VOICE</text>
+<rect x="270" y="1357.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="307.0" y="1384.0" class="key-label">—</text>
+<rect x="350" y="1357.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="387.0" y="1384.0" class="key-label">—</text>
+<rect x="430" y="1357.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="467.0" y="1384.0" class="key-label">PREV</text>
+<rect x="630" y="1357.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="1384.0" class="key-label">VOL-</text>
+<rect x="710" y="1357.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="747.0" y="1376.0" class="key-label">WARPR</text>
+<text x="747.0" y="1394.0" class="key-label-small" style="fill:#555">Normal</text>
+<rect x="790" y="1357.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="827.0" y="1376.0" class="key-label">WARPR</text>
+<text x="827.0" y="1394.0" class="key-label-small" style="fill:#555">Grid</text>
+<rect x="870" y="1357.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="907.0" y="1376.0" class="key-label">WARPR</text>
+<text x="907.0" y="1394.0" class="key-label-small" style="fill:#555">Screen</text>
+<rect x="950" y="1357.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="987.0" y="1376.0" class="key-label">WARPR</text>
+<text x="987.0" y="1394.0" class="key-label-small" style="fill:#555">Pick</text>
+<rect x="1030" y="1357.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="1067.0" y="1376.0" class="key-label">WARPR</text>
+<text x="1067.0" y="1394.0" class="key-label-small" style="fill:#555">Hint</text>
+<rect x="30" y="1417.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="67.0" y="1444.0" class="key-label">—</text>
+<rect x="110" y="1417.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="147.0" y="1444.0" class="key-label">—</text>
+<rect x="190" y="1417.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="227.0" y="1444.0" class="key-label">—</text>
+<rect x="270" y="1417.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="307.0" y="1444.0" class="key-label">—</text>
+<rect x="350" y="1417.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="387.0" y="1444.0" class="key-label">—</text>
+<rect x="430" y="1417.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="467.0" y="1444.0" class="key-label">PLAY</text>
+<rect x="630" y="1417.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="1444.0" class="key-label">MUTE</text>
+<rect x="710" y="1417.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="747.0" y="1436.0" class="key-label">WARPR</text>
+<text x="747.0" y="1454.0" class="key-label-small" style="fill:#555">Normal</text>
+<rect x="790" y="1417.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="827.0" y="1436.0" class="key-label">WARPR</text>
+<text x="827.0" y="1454.0" class="key-label-small" style="fill:#555">Grid</text>
+<rect x="870" y="1417.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="907.0" y="1436.0" class="key-label">WARPR</text>
+<text x="907.0" y="1454.0" class="key-label-small" style="fill:#555">Screen</text>
+<rect x="950" y="1417.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="987.0" y="1436.0" class="key-label">WARPR</text>
+<text x="987.0" y="1454.0" class="key-label-small" style="fill:#555">Pick</text>
+<rect x="1030" y="1417.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
+<text x="1067.0" y="1436.0" class="key-label">WARPR</text>
+<text x="1067.0" y="1454.0" class="key-label-small" style="fill:#555">Hint</text>
+<rect x="206.0" y="1489.0" width="74" height="54" rx="7" fill="#ffe0a0" stroke="#cc8800"/>
+<text x="243.0" y="1516.0" class="key-label">(held)</text>
+<rect x="302.0" y="1498.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="339.0" y="1525.0" class="key-label">—</text>
+<rect x="398.0" y="1486.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="435.0" y="1513.0" class="key-label">APP</text>
+<rect x="742.0" y="1486.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="779.0" y="1513.0" class="key-label">⌘ SPC</text>
+<rect x="838.0" y="1498.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="875.0" y="1525.0" class="key-label">⌘⇧ S</text>
+<rect x="934.0" y="1489.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="971.0" y="1516.0" class="key-label">⌘⌃ SPC</text>
+<text x="30" y="1628.0" class="layer-title">Gaming (4) - No homerow mods</text>
+<rect x="20" y="1635.0" width="1094" height="285.0" rx="10" fill="#ffe8e8" stroke="#bbb"/>
+<rect x="30" y="1640.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="1667.0" class="key-label">ESC</text>
+<rect x="110" y="1640.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="147.0" y="1667.0" class="key-label">Q</text>
+<rect x="190" y="1640.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="227.0" y="1667.0" class="key-label">W</text>
+<rect x="270" y="1640.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="307.0" y="1667.0" class="key-label">E</text>
+<rect x="350" y="1640.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="387.0" y="1667.0" class="key-label">R</text>
+<rect x="430" y="1640.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="467.0" y="1667.0" class="key-label">T</text>
+<rect x="630" y="1640.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="1667.0" class="key-label">Y</text>
+<rect x="710" y="1640.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="1667.0" class="key-label">U</text>
+<rect x="790" y="1640.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="1667.0" class="key-label">I</text>
+<rect x="870" y="1640.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="1667.0" class="key-label">O</text>
+<rect x="950" y="1640.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="987.0" y="1667.0" class="key-label">P</text>
+<rect x="1030" y="1640.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="1067.0" y="1667.0" class="key-label">BSPC</text>
+<rect x="30" y="1700.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="1727.0" class="key-label">TAB</text>
+<rect x="110" y="1700.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="147.0" y="1727.0" class="key-label">A</text>
+<rect x="190" y="1700.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="227.0" y="1727.0" class="key-label">S</text>
+<rect x="270" y="1700.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="307.0" y="1727.0" class="key-label">D</text>
+<rect x="350" y="1700.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="387.0" y="1727.0" class="key-label">F</text>
+<rect x="430" y="1700.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="467.0" y="1727.0" class="key-label">G</text>
+<rect x="630" y="1700.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="1727.0" class="key-label">H</text>
+<rect x="710" y="1700.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="1719.0" class="key-label">J</text>
+<text x="747.0" y="1737.0" class="key-label-small" style="fill:#555">⌘R</text>
+<rect x="790" y="1700.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="1719.0" class="key-label">K</text>
+<text x="827.0" y="1737.0" class="key-label-small" style="fill:#555">⌃R</text>
+<rect x="870" y="1700.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="1719.0" class="key-label">L</text>
+<text x="907.0" y="1737.0" class="key-label-small" style="fill:#555">⌥R</text>
+<rect x="950" y="1700.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="987.0" y="1719.0" class="key-label">;</text>
+<text x="987.0" y="1737.0" class="key-label-small" style="fill:#555">⇧R</text>
+<rect x="1030" y="1700.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="1067.0" y="1727.0" class="key-label">&#x27;</text>
+<rect x="30" y="1760.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="1787.0" class="key-label">LSHFT</text>
+<rect x="110" y="1760.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="147.0" y="1787.0" class="key-label">Z</text>
+<rect x="190" y="1760.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="227.0" y="1787.0" class="key-label">X</text>
+<rect x="270" y="1760.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="307.0" y="1787.0" class="key-label">C</text>
+<rect x="350" y="1760.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="387.0" y="1787.0" class="key-label">V</text>
+<rect x="430" y="1760.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="467.0" y="1787.0" class="key-label">B</text>
+<rect x="630" y="1760.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="1787.0" class="key-label">N</text>
+<rect x="710" y="1760.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="1787.0" class="key-label">M</text>
+<rect x="790" y="1760.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="1787.0" class="key-label">,</text>
+<rect x="870" y="1760.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="1787.0" class="key-label">.</text>
+<rect x="950" y="1760.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="987.0" y="1787.0" class="key-label">/</text>
+<rect x="1030" y="1760.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="1067.0" y="1787.0" class="key-label">ESC</text>
+<rect x="206.0" y="1832.0" width="74" height="54" rx="7" fill="#d7ecff" stroke="#5a9fd4"/>
+<text x="243.0" y="1851.0" class="key-label">MO 3</text>
+<text x="243.0" y="1869.0" class="key-label-small" style="fill:#555">Sys</text>
+<rect x="302.0" y="1841.0" width="74" height="54" rx="7" fill="#d7ecff" stroke="#5a9fd4"/>
+<text x="339.0" y="1860.0" class="key-label">MO 2</text>
+<text x="339.0" y="1878.0" class="key-label-small" style="fill:#555">Raise</text>
+<rect x="398.0" y="1829.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="435.0" y="1856.0" class="key-label">SPACE</text>
+<rect x="742.0" y="1829.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="779.0" y="1856.0" class="key-label">RET</text>
+<rect x="838.0" y="1841.0" width="74" height="54" rx="7" fill="#d7ecff" stroke="#5a9fd4"/>
+<text x="875.0" y="1860.0" class="key-label">MO 1</text>
+<text x="875.0" y="1878.0" class="key-label-small" style="fill:#555">Lower</text>
+<rect x="934.0" y="1832.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="971.0" y="1859.0" class="key-label">RALT</text>
+<text x="30" y="1971.0" class="layer-title">WM (5) - Omarchy tiling (hold Enter)</text>
+<rect x="20" y="1978.0" width="1094" height="285.0" rx="10" fill="#e8fbff" stroke="#bbb"/>
+<rect x="30" y="1983.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="2010.0" class="key-label">⌘TAB</text>
+<rect x="110" y="1983.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="147.0" y="2010.0" class="key-label">⌘1</text>
+<rect x="190" y="1983.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="227.0" y="2010.0" class="key-label">⌘2</text>
+<rect x="270" y="1983.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="307.0" y="2010.0" class="key-label">⌘3</text>
+<rect x="350" y="1983.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="387.0" y="2010.0" class="key-label">⌘4</text>
+<rect x="430" y="1983.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="467.0" y="2010.0" class="key-label">⌘5</text>
+<rect x="630" y="1983.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="2010.0" class="key-label">⌘6</text>
+<rect x="710" y="1983.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="2010.0" class="key-label">⌘7</text>
+<rect x="790" y="1983.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="2010.0" class="key-label">⌘8</text>
+<rect x="870" y="1983.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="2010.0" class="key-label">⌘9</text>
+<rect x="950" y="1983.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="987.0" y="2010.0" class="key-label">⌘0</text>
+<rect x="1030" y="1983.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="1067.0" y="2010.0" class="key-label">—</text>
+<rect x="30" y="2043.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="2070.0" class="key-label">⌘G</text>
+<rect x="110" y="2043.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="147.0" y="2070.0" class="key-label">⌘⇧TAB</text>
+<rect x="190" y="2043.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="227.0" y="2070.0" class="key-label">⌘⌥TAB</text>
+<rect x="270" y="2043.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="307.0" y="2070.0" class="key-label">—</text>
+<rect x="350" y="2043.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="387.0" y="2070.0" class="key-label">—</text>
+<rect x="430" y="2043.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="467.0" y="2070.0" class="key-label">—</text>
+<rect x="630" y="2043.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="2070.0" class="key-label">⌘←</text>
+<rect x="710" y="2043.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="2070.0" class="key-label">⌘↓</text>
+<rect x="790" y="2043.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="2070.0" class="key-label">⌘↑</text>
+<rect x="870" y="2043.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="2070.0" class="key-label">⌘→</text>
+<rect x="950" y="2043.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="987.0" y="2070.0" class="key-label">—</text>
+<rect x="1030" y="2043.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="1067.0" y="2070.0" class="key-label">—</text>
+<rect x="30" y="2103.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="67.0" y="2130.0" class="key-label">⌘⇧1</text>
+<rect x="110" y="2103.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="147.0" y="2130.0" class="key-label">⌘⇧2</text>
+<rect x="190" y="2103.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="227.0" y="2130.0" class="key-label">⌘⇧3</text>
+<rect x="270" y="2103.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="307.0" y="2130.0" class="key-label">⌘⇧4</text>
+<rect x="350" y="2103.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="387.0" y="2130.0" class="key-label">⌘⇧5</text>
+<rect x="430" y="2103.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="467.0" y="2130.0" class="key-label">—</text>
+<rect x="630" y="2103.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="667.0" y="2130.0" class="key-label">⌘⇧←</text>
+<rect x="710" y="2103.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="747.0" y="2130.0" class="key-label">⌘⇧↓</text>
+<rect x="790" y="2103.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="827.0" y="2130.0" class="key-label">⌘⇧↑</text>
+<rect x="870" y="2103.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="907.0" y="2130.0" class="key-label">⌘⇧→</text>
+<rect x="950" y="2103.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="987.0" y="2130.0" class="key-label">⌘⌥←</text>
+<rect x="1030" y="2103.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="1067.0" y="2130.0" class="key-label">⌘⌥→</text>
+<rect x="206.0" y="2175.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="243.0" y="2202.0" class="key-label">LGUI</text>
+<rect x="302.0" y="2184.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="339.0" y="2211.0" class="key-label">—</text>
+<rect x="398.0" y="2172.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="435.0" y="2199.0" class="key-label">SPACE</text>
+<rect x="742.0" y="2172.0" width="74" height="54" rx="7" fill="#ffe0a0" stroke="#cc8800"/>
+<text x="779.0" y="2199.0" class="key-label">(held)</text>
+<rect x="838.0" y="2184.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
+<text x="875.0" y="2211.0" class="key-label">RALT</text>
+<rect x="934.0" y="2175.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="971.0" y="2202.0" class="key-label">—</text>
+</svg>
