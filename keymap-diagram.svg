@@ -14,7 +14,7 @@ text{font-family:'DejaVu Sans','Arial',sans-serif;fill:#1a1a1a;}
 <text x="30" y="122" class="feat">Combos: keys 38+39 (thumb inner) =&gt; &amp;tog 4 Gaming</text>
 <text x="30" y="142" class="feat">Homerow mods: hml/hmr hold-tap 200ms. Base: A=Shift S=Alt D=Ctrl F=GUI | J=GUI K=Ctrl L=Alt ;=Shift</text>
 <text x="30" y="162" class="feat">Thumbs: L=MO3(System) MO2(Raise) SPACE | LT5(RET/WM hold) MO1(Lower) RALT</text>
-<text x="30" y="182" class="feat">MO3 Warpr (right half, muscle-memory columns, mirrored on all 3 rows): U/J/M=Normal(⌘⌃U) I/K/,=Grid(⌘⌃I) O/L/.=Screen(⌘⌃O) P/;/ /=Pick(⌘⌃P) BSPC/&#x27;/ESC(outer)=Hint(⌘⌃Y)</text>
+<text x="30" y="182" class="feat">MO3 Warpr (home row, right half): J=Normal(⌘⌃U) K=Grid(⌘⌃I) L=Screen(⌘⌃O) ;=Pick(⌘⌃P) &#x27;=Hint(⌘⌃Y) — top/bottom rows free</text>
 <text x="30" y="202" class="feat">Config: BT TX PWR +8dBm | Debounce 1/10ms | ZMK Studio unlocked | BLE experimental+passkey | RGB/sleep/OLED/USB-log off</text>
 <text x="30" y="256.0" class="layer-title">Base (default)</text>
 <rect x="20" y="263.0" width="1094" height="285.0" rx="10" fill="#e8f4ff" stroke="#bbb"/>
@@ -303,21 +303,16 @@ text{font-family:'DejaVu Sans','Arial',sans-serif;fill:#1a1a1a;}
 <text x="467.0" y="1324.0" class="key-label">NEXT</text>
 <rect x="630" y="1297.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
 <text x="667.0" y="1324.0" class="key-label">VOL+</text>
-<rect x="710" y="1297.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
-<text x="747.0" y="1316.0" class="key-label">WARPR</text>
-<text x="747.0" y="1334.0" class="key-label-small" style="fill:#555">Normal</text>
-<rect x="790" y="1297.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
-<text x="827.0" y="1316.0" class="key-label">WARPR</text>
-<text x="827.0" y="1334.0" class="key-label-small" style="fill:#555">Grid</text>
-<rect x="870" y="1297.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
-<text x="907.0" y="1316.0" class="key-label">WARPR</text>
-<text x="907.0" y="1334.0" class="key-label-small" style="fill:#555">Screen</text>
-<rect x="950" y="1297.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
-<text x="987.0" y="1316.0" class="key-label">WARPR</text>
-<text x="987.0" y="1334.0" class="key-label-small" style="fill:#555">Pick</text>
-<rect x="1030" y="1297.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
-<text x="1067.0" y="1316.0" class="key-label">WARPR</text>
-<text x="1067.0" y="1334.0" class="key-label-small" style="fill:#555">Hint</text>
+<rect x="710" y="1297.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="747.0" y="1324.0" class="key-label">—</text>
+<rect x="790" y="1297.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="827.0" y="1324.0" class="key-label">—</text>
+<rect x="870" y="1297.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="907.0" y="1324.0" class="key-label">—</text>
+<rect x="950" y="1297.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="987.0" y="1324.0" class="key-label">—</text>
+<rect x="1030" y="1297.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="1067.0" y="1324.0" class="key-label">—</text>
 <rect x="30" y="1357.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
 <text x="67.0" y="1384.0" class="key-label">COFFEE</text>
 <rect x="110" y="1357.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
@@ -361,21 +356,16 @@ text{font-family:'DejaVu Sans','Arial',sans-serif;fill:#1a1a1a;}
 <text x="467.0" y="1444.0" class="key-label">PLAY</text>
 <rect x="630" y="1417.0" width="74" height="54" rx="7" fill="#fff" stroke="#888"/>
 <text x="667.0" y="1444.0" class="key-label">MUTE</text>
-<rect x="710" y="1417.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
-<text x="747.0" y="1436.0" class="key-label">WARPR</text>
-<text x="747.0" y="1454.0" class="key-label-small" style="fill:#555">Normal</text>
-<rect x="790" y="1417.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
-<text x="827.0" y="1436.0" class="key-label">WARPR</text>
-<text x="827.0" y="1454.0" class="key-label-small" style="fill:#555">Grid</text>
-<rect x="870" y="1417.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
-<text x="907.0" y="1436.0" class="key-label">WARPR</text>
-<text x="907.0" y="1454.0" class="key-label-small" style="fill:#555">Screen</text>
-<rect x="950" y="1417.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
-<text x="987.0" y="1436.0" class="key-label">WARPR</text>
-<text x="987.0" y="1454.0" class="key-label-small" style="fill:#555">Pick</text>
-<rect x="1030" y="1417.0" width="74" height="54" rx="7" fill="#f0e6ff" stroke="#8a5acc"/>
-<text x="1067.0" y="1436.0" class="key-label">WARPR</text>
-<text x="1067.0" y="1454.0" class="key-label-small" style="fill:#555">Hint</text>
+<rect x="710" y="1417.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="747.0" y="1444.0" class="key-label">—</text>
+<rect x="790" y="1417.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="827.0" y="1444.0" class="key-label">—</text>
+<rect x="870" y="1417.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="907.0" y="1444.0" class="key-label">—</text>
+<rect x="950" y="1417.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="987.0" y="1444.0" class="key-label">—</text>
+<rect x="1030" y="1417.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>
+<text x="1067.0" y="1444.0" class="key-label">—</text>
 <rect x="206.0" y="1489.0" width="74" height="54" rx="7" fill="#ffe0a0" stroke="#cc8800"/>
 <text x="243.0" y="1516.0" class="key-label">(held)</text>
 <rect x="302.0" y="1498.0" width="74" height="54" rx="7" fill="#f6f6f6" stroke="#ccc"/>

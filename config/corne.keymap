@@ -95,16 +95,15 @@
         };
 
         system_layer {
-            // Right half: warpr launchers (hold MO3 with left thumb).
-            // Muscle memory: same physical columns as the Hyprland shortcut letters (Super+Ctrl+Y/U/I/O/P).
-            //   U col = Normal (⌘⌃U)   I col = Grid (⌘⌃I)   O col = Screen (⌘⌃O)   P col = Pick (⌘⌃P)
-            //   Hint (⌘⌃Y) lives on the outer/pinky column (BSPC/;/ /) as the primary "jump" action —
-            //   Y's base column is taken by VOL_UP/VOL_DN/MUTE on the left edge.
-            // Mirrored across all 3 rows so any row is easy to hit with the same finger.
+            // Right half: warpr launchers (hold MO3 with left thumb), home row only.
+            // Muscle memory: same physical columns as the Hyprland shortcut letters (Super+Ctrl+U/I/O/P).
+            //   J/U-col = Normal (⌘⌃U)   K/I-col = Grid (⌘⌃I)   L/O-col = Screen (⌘⌃O)   ;/P-col = Pick (⌘⌃P)
+            //   '/outer-pinky col = Hint (⌘⌃Y) — primary "jump" action on the easy pinky column.
+            // Top/bottom rows freed (trans) to avoid accidental triggers and keep keys available.
             bindings = <
-&kp K_SLEEP   &trans  &trans               &trans  &trans  &kp C_NEXT           &kp C_VOLUME_UP    &kp LG(LC(U))  &kp LG(LC(I))  &kp LG(LC(O))  &kp LG(LC(P))  &kp LG(LC(Y))
+&kp K_SLEEP   &trans  &trans               &trans  &trans  &kp C_NEXT           &kp C_VOLUME_UP    &trans         &trans         &trans         &trans         &trans
 &kp K_COFFEE  &trans  &kp C_VOICE_COMMAND  &trans  &trans  &kp C_PREVIOUS       &kp C_VOLUME_DOWN  &kp LG(LC(U))  &kp LG(LC(I))  &kp LG(LC(O))  &kp LG(LC(P))  &kp LG(LC(Y))
-&trans        &trans  &trans               &trans  &trans  &kp C_PLAY_PAUSE     &kp K_MUTE         &kp LG(LC(U))  &kp LG(LC(I))  &kp LG(LC(O))  &kp LG(LC(P))  &kp LG(LC(Y))
+&trans        &trans  &trans               &trans  &trans  &kp C_PLAY_PAUSE     &kp K_MUTE         &trans         &trans         &trans         &trans         &trans
                                            &trans  &trans  &kp K_APPLICATION    &kp LG(SPACE)      &kp LG(LS(S))  &kp LG(LC(SPACE))
             >;
 
